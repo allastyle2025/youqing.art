@@ -56,5 +56,24 @@ export const mediaItems: MediaItem[] = [
       zh: "深圳特区报",
       en: "Shenzhen Special Zone Daily"
     }
+  },
+  {
+    id: 3,
+    title: {
+      zh: "《有情·思源》长江入海口艺术驻地创作获媒体关注",
+      en: "You Qing: Remembering the Source — Art Residency at the Yangtze River Estuary Draws Media Attention"
+    },
+    type: "image",
+    thumbnail: "/assets/images/youqing-2026-10-06-3.jpg",
+    date: "2026-10-06",
+    description: {
+      zh: "「有情」年度作品《有情·思源》于长江入海口完成艺术驻地创作并震撼上演，上海宝山新闻等媒体对此进行报导",
+      en: "You Qing's annual work \"Remembering the Source\" completed its art residency at the mouth of the Yangtze River and premiered, covered by Shanghai Baoshan News and other media"
+    },
+    link: "https://m.kankanews.com/detail/1OwGA7vbKyE",
+    mediaName: {
+      zh: "看看新闻",
+      en: "Kankan News"
+    }
   }
 ];

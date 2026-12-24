@@ -230,16 +230,36 @@
         },
         {
             "id": 13,
-            "month": "",
-            "day": "",
-            "year": "∞",
+            "month": "10",
+            "day": "06",
+            "year": "2026",
             "title": {
-                "zh": "2026 · 未完待续",
-                "en": "2026 · To Be Continued"
+                "zh": "《有情·思源》年度作品震撼上演",
+                "en": "You Qing: Remembering the Source Annual Work Premieres"
             },
             "description": {
-                "zh": "丙午马年，我们继续'跨越山海，利乐有情'...",
-                "en": "In the Year of the Horse, we continue the journey of \"Across hills and tides, awakening the hearts of all beings……\""
+                "zh": "2026年度作品《有情·思源》于长江入海口完成艺术驻地创作并正式上演。",
+                "en": "The 2026 annual work \"You Qing: Remembering the Source\" completed its art residency at the Yangtze River estuary and officially premiered."
+            },
+            "location": {
+                "zh": "长江入海口",
+                "en": "Yangtze River Estuary"
+            },
+            "date": "2026.10.06",
+            "link": "https://m.kankanews.com/detail/1OwGA7vbKyE"
+        },
+        {
+            "id": 14,
+            "month": "∞",
+            "day": "",
+            "year": "",
+            "title": {
+                "zh": "2027 · 未完待续",
+                "en": "2027 · To Be Continued"
+            },
+            "description": {
+                "zh": "丁未羊年，我们继续'跨越山海，利乐有情'...",
+                "en": "In the Year of the Sheep, we continue the journey of \"Across hills and tides, awakening the hearts of all beings……\""
             },
             "location": "",
             "date": "",

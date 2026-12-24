@@ -138,9 +138,9 @@ export default function Footer() {
           {/* 品牌 */}
           <div>
             <h3 style={{
-              fontFamily: 'var(--font-display)',
+              fontFamily: 'var(--font-calligraphy)',
               fontSize: '1.25rem',
-              fontWeight: 700,
+              fontWeight: 400,
               marginBottom: '1rem',
             }}>
               {i18n.language === 'zh' ? '有情' : 'You Qing'}

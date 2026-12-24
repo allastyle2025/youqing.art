@@ -5,6 +5,15 @@
   box-sizing: border-box;
 }
 
+/* 古典刻本宋字体（用于「有情」「众生有情」标题） */
+@font-face {
+  font-family: 'AaGuDianKeBenSong';
+  src: url('/assets/fonts/AaGuDianKeBenSong-2.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --color-primary: #2D1B1B;
   --color-secondary: #6B4423;
@@ -15,6 +24,7 @@
   
   --font-display: 'Playfair Display', serif;
   --font-body: 'Inter', sans-serif;
+  --font-calligraphy: 'AaGuDianKeBenSong', 'Playfair Display', serif;
 }
 
 body {
@@ -67,9 +77,9 @@ body {
 }
 
 .navbar-logo span {
-  font-family: var(--font-display);
+  font-family: var(--font-calligraphy);
   font-size: 1.25rem;
-  font-weight: 700;
+  font-weight: 400;
   transition: color 0.3s ease;
 }
 
@@ -426,8 +436,8 @@ body.show-device-info [data-device-info-btn] {
 }
 
 .hero-title {
-  font-family: var(--font-display);
-  font-weight: 700;
+  font-family: var(--font-calligraphy);
+  font-weight: 400;
   white-space: pre-line;
 }
 

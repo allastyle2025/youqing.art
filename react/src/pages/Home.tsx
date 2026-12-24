@@ -206,6 +206,25 @@ export default function Home() {
             </p>
           </div>
 
+          {/* 视频 2026 */}
+          <div style={{ maxWidth: '768px', margin: '0 auto 3rem', padding: '0 1rem' }}>
+            <div style={{
+              aspectRatio: '16/9',
+              borderRadius: '0.75rem',
+              overflow: 'hidden',
+              boxShadow: '0 4px 6px rgba(0,0,0,0.1)',
+            }}>
+              <iframe
+                src="https://player.bilibili.com/player.html?bvid=BV1DnUWzdEQ5&p=1&autoplay=0&danmaku=0&high_quality=1"
+                style={{ width: '100%', height: '100%', border: 'none' }}
+                allowFullScreen
+              />
+            </div>
+            <p style={{ textAlign: 'center', color: '#4b5563', marginTop: '1rem' }}>
+              {t('video.2026')}
+            </p>
+          </div>
+
           {/* 愿景与使命 */}
           <div style={{ maxWidth: '896px', margin: '0 auto', padding: '0 1rem' }}>
             <div
@@ -326,7 +345,7 @@ export default function Home() {
               padding: '0 1rem',
             }}
           >
-            {albums.slice(0, 4).map((album) => (
+            {albums.slice(-4).map((album) => (
               <Link
                 key={album.id}
                 to="/gallery"
@@ -416,6 +435,7 @@ export default function Home() {
         <div className="container">
           <div className="section-header">
             <h2 className="section-title">{t('media.title')}</h2>
+            <p className="section-subtitle">{t('media.description')}</p>
           </div>
 
           <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 1rem' }}>

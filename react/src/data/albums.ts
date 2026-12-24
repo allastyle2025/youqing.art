@@ -69,5 +69,19 @@ export const albums: Album[] = [
     },
     cover: "https://cdn.djybrs.cn/uploads/youqing/20251108/2025-11-08.8.JPG",
     imageCount: 9
+  },
+  {
+    id: 5,
+    title: {
+      zh: "《有情·思源》年度作品震撼上演",
+      en: "You Qing: Remembering the Source Annual Performance"
+    },
+    date: "2026.10.6",
+    description: {
+      zh: "长江入海口艺术驻地创作",
+      en: "Art residency creation at the mouth of the Yangtze River"
+    },
+    cover: "/assets/images/youqing-2026-10-06-1.jpg",
+    imageCount: 7
   }
 ];

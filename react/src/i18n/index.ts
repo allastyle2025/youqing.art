@@ -46,6 +46,7 @@ const resources = {
       video: {
         2024: '「有情」2024共创作品舞台呈现',
         2025: '「有情」2025在地社区共建回顾',
+        2026: '「有情」2026艺术驻地创作纪实',
       },
       gallery: {
         title: '演出画廊',
@@ -63,6 +64,7 @@ const resources = {
       },
       media: {
         title: '媒体报道',
+        description: '「有情」项目自诞生以来，受到包括美中时报（Sino US Times）、澎湃新闻、深圳特区报、上海宝山新闻等国际国内媒体的关注报导。',
       },
       contact: {
         title: '联系我们',
@@ -121,6 +123,7 @@ const resources = {
       video: {
         2024: 'You Qing 2024 Co-creation Performance',
         2025: 'You Qing 2025 Community Building Review',
+        2026: 'You Qing 2026 Art Residency Documentary',
       },
       gallery: {
         title: 'Performance Gallery',
@@ -138,6 +141,7 @@ const resources = {
       },
       media: {
         title: 'Media Coverage',
+        description: 'Since its inception, You Qing has been covered by international and domestic media including Sino US Times, The Paper, Shenzhen Special Zone Daily, and Shanghai Baoshan News.',
       },
       contact: {
         title: 'Contact Us',

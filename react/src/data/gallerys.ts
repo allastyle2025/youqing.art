@@ -74,5 +74,17 @@ export const gallerys: Gallery[] = [
       { id: 8, filename: "2025-11-08.7.JPG", url: "https://cdn.djybrs.cn/uploads/youqing/20251108/2025-11-08.7.JPG", alt: "有情 2025-11-08 7" },
       { id: 9, filename: "2025-11-08.8.JPG", url: "https://cdn.djybrs.cn/uploads/youqing/20251108/2025-11-08.8.JPG", alt: "有情 2025-11-08 8" }
     ]
+  },
+  {
+    albumId: 5,
+    images: [
+      { id: 1, filename: "youqing-2026-10-06-1.jpg", url: "/assets/images/youqing-2026-10-06-1.jpg", alt: "有情·思源 2026-10-06 1" },
+      { id: 2, filename: "youqing-2026-10-06-2.jpg", url: "/assets/images/youqing-2026-10-06-2.jpg", alt: "有情·思源 2026-10-06 2" },
+      { id: 3, filename: "youqing-2026-10-06-3.jpg", url: "/assets/images/youqing-2026-10-06-3.jpg", alt: "有情·思源 2026-10-06 3" },
+      { id: 4, filename: "youqing-2026-10-06-4.jpg", url: "/assets/images/youqing-2026-10-06-4.jpg", alt: "有情·思源 2026-10-06 4" },
+      { id: 5, filename: "youqing-2026-10-06-5.jpg", url: "/assets/images/youqing-2026-10-06-5.jpg", alt: "有情·思源 2026-10-06 5" },
+      { id: 6, filename: "youqing-2026-10-06-6.jpg", url: "/assets/images/youqing-2026-10-06-6.jpg", alt: "有情·思源 2026-10-06 6" },
+      { id: 7, filename: "youqing-2026-10-06-7.jpg", url: "/assets/images/youqing-2026-10-06-7.jpg", alt: "有情·思源 2026-10-06 7" }
+    ]
   }
 ];
